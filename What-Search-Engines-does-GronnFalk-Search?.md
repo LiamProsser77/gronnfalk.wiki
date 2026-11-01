@@ -10,3 +10,5 @@ Google: https://google.com
 Brave: https://search.brave.com/
 
 DuckDuckGo: https://duckduckgo.com
+
+Degoog: https://degoog.org
